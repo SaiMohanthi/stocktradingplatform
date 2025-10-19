@@ -1,0 +1,9 @@
+[ {
+  "id" : "u1",
+  "name" : "Sharath",
+  "cash" : 10000.0,
+  "portfolio" : {
+    "holdings" : { },
+    "transactions" : [ ]
+  }
+} ]
